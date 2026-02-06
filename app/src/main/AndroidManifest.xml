@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FieldApp"
+        tools:targetApi="31">
+        <activity
+            android:name=".Project.Screen.TextViewes"
+            android:exported="false"
+            android:label="@string/title_activity_text_viewes"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.AccountLedgerScreen"
+            android:exported="false"
+            android:label="@string/title_activity_account_ledger_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.SaleListScreen"
+            android:exported="false"
+            android:label="@string/title_activity_sale_list_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.ItemsNotBilledScreen"
+            android:exported="false"
+            android:label="@string/title_activity_sale_list_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.PendingOrders"
+            android:exported="false"
+            android:label="@string/title_activity_pending_orders"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.ConfirmOrderScreen"
+            android:exported="false"
+            android:label="@string/title_activity_confirm_order_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.PlaceOrderScreen"
+            android:exported="false"
+            android:label="@string/title_activity_place_order_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.SaleReportScreen"
+            android:exported="false"
+            android:label="@string/title_activity_sale_report_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.PartiesNotBilledScreen"
+            android:exported="false"
+            android:label="@string/title_activity_parties_not_billed_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.AddTourScreen"
+            android:exported="false"
+            android:label="@string/title_activity_add_tour_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.DistributorListScreen"
+            android:exported="false"
+            android:label="@string/title_activity_distributor_list_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.MyProfileScreen"
+            android:exported="false"
+            android:label="@string/title_activity_my_profile_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.TestScreen"
+            android:exported="false"
+            android:label="@string/title_activity_test_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.HomeScreen"
+            android:exported="false"
+            android:label="@string/title_activity_home_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.LoginScreen"
+            android:exported="false"
+            android:label="@string/title_activity_login_screen"
+            android:theme="@style/Theme.FieldApp" />
+        <activity
+            android:name=".Project.Screen.SplashScreen"
+            android:exported="true"
+            android:label="@string/title_activity_splash_screen"
+            android:theme="@style/Theme.FieldApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

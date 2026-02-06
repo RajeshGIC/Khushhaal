@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Field App</string>
+    <string name="title_activity_splash_screen">SplashScreen</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_test_screen">TestScreen</string>
+    <string name="title_activity_my_profile_screen">MyProfileScreen</string>
+    <string name="title_activity_distributor_list_screen">DistributorListScreen</string>
+    <string name="title_activity_add_tour_screen">AddTourScreen</string>
+    <string name="title_activity_parties_not_billed_screen">PartiesNotBilledScreen</string>
+    <string name="title_activity_place_order_screen">PlaceOrderScreen</string>
+    <string name="title_activity_sale_report_screen">SaleReportScreen</string>
+    <string name="title_activity_confirm_order_screen">ConfirmOrderScreen</string>
+    <string name="title_activity_pending_orders">PendingOrders</string>
+    <string name="title_activity_sale_list_screen">SaleListScreen</string>
+    <string name="title_activity_items_not_billed">ItemsNotBilled</string>
+    <string name="title_activity_account_ledger_screen">AccountLedgerScreen</string>
+    <string name="title_activity_text_viewes">TextViewes</string>
+</resources>
